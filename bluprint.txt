@@ -1,0 +1,8 @@
+Main
+	> Handles the game setup creating the player and the main game loop
+fightMonster()
+	> Handles the fight between the player and a single monster
+	> Asks player for decision and handles run or fight
+attackMonster()
+	> Handles player attack inc level up
+attackPlayer handles monster attacking player

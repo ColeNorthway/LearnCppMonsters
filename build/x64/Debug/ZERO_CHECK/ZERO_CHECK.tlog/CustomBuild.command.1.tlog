@@ -1,0 +1,10 @@
+^C:\USERS\Q\PROGRAMS\LEARN_CPP_PROJ\24.X-MONSTERS\BUILD\CMAKEFILES\B55804C343BFF9FDD4B9B0DDC7E43C40\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/q/programs/learn_cpp_proj/24.X-Monsters -BC:/Users/q/programs/learn_cpp_proj/24.X-Monsters/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/q/programs/learn_cpp_proj/24.X-Monsters/build/Monsters.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

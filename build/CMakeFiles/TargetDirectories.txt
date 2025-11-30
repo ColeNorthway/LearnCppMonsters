@@ -1,0 +1,3 @@
+C:/Users/q/programs/learn_cpp_proj/24.X-Monsters/build/CMakeFiles/Monsters.dir
+C:/Users/q/programs/learn_cpp_proj/24.X-Monsters/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/q/programs/learn_cpp_proj/24.X-Monsters/build/CMakeFiles/ZERO_CHECK.dir
